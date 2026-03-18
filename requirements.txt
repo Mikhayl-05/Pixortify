@@ -1,0 +1,33 @@
+# PixelWeave (Pixortify) — Python Dependencies
+# ============================================
+# Install semua dengan:
+#   pip install -r requirements.txt
+#
+# Catatan untuk Linux (Ubuntu/Debian):
+#   Jika tkinter tidak tersedia, jalankan dulu:
+#   sudo apt install python3-tk
+#
+# Python minimum: 3.10+
+
+# ── Core (wajib) ──────────────────────────────────────────────
+numpy>=1.24.0          # array processing & vectorisation
+Pillow>=9.5.0          # image loading, saving, processing
+scipy>=1.10.0          # cKDTree untuk KD-Tree matching
+
+# ── GUI (wajib untuk mode GUI) ────────────────────────────────
+customtkinter>=5.2.0   # dark-mode GUI framework (wraps tkinter)
+# tkinter sudah bundled dengan Python di Windows & macOS.
+# Di Linux: sudo apt install python3-tk
+
+# ── GPU acceleration (opsional, pilih salah satu) ─────────────
+# PyTorch CUDA (direkomendasikan jika punya NVIDIA GPU):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+# torch>=2.0.0
+
+# CuPy (alternatif GPU, lebih ringan):
+#   pip install cupy-cuda12x    # untuk CUDA 12.x
+#   pip install cupy-cuda11x    # untuk CUDA 11.x
+# cupy-cuda12x>=12.0.0
+
+# ── Opsional: metrik kualitas yang lebih akurat ───────────────
+# scikit-image>=0.21.0   # untuk windowed SSIM yang lebih presisi
